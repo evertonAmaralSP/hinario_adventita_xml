@@ -1,0 +1,1 @@
+# hinario_adventita_xml
